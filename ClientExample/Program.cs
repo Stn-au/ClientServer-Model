@@ -19,11 +19,11 @@ namespace ClientExample
             {
                 while (true)
                 {
-                    Console.Write("\nEnter the message (or type 'time' / exit) : ");
+                    Console.Write("\nEnter the message (or type 'time'/'info' / 'exit') : ");
                     String str = Console.ReadLine();
 
                     if (string.IsNullOrWhiteSpace(str)) continue;
-                    if (str.Trim().ToLower() == "exit") break;
+                    if (str.Trim().ToLower() == "exit") Environment.Exit(0);
 
                     TcpClient tcpclnt = new TcpClient();
                     Console.WriteLine("Connecting.....");
